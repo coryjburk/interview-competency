@@ -1,6 +1,8 @@
 # Career Studio | Competency Interview Toolkit
 
-**User manual · V2.1 peer review candidate · Created by Cory Burk**
+**User manual · V2.1.1 peer review candidate · Created by Cory Burk**
+
+**Expected hosted address:** https://coryjburk.github.io/interview-competency/
 
 ## 1. Choose your experience
 
@@ -68,3 +70,12 @@ A percentage is simply the average of scores as a fraction of four. It is not a 
 ## 8. Privacy and troubleshooting
 
 Browser storage can be unavailable or cleared. Export regularly. The application does not store audio recordings or operate an AI backend. Browser speech recognition may process audio remotely; external AI receives the text you paste. Use anonymized examples and protect exported files. For microphone use, try a supported browser on HTTPS, check permissions, and use typed practice if needed. If clipboard copying fails, manually select the displayed prompt or summary. If scores do not parse, enter them manually. See the [FAQ](faq.html) for more details.
+
+Exports include product and release attribution. External AI-generated summaries may not follow the requested attribution. Browser storage can be shared by project pages on the same hostname if they use the same keys.
+
+---
+
+**Career Studio | Competency Interview Toolkit V2.1.1**  
+Created by Cory Burk · © 2026 Cory Burk  
+https://coryjburk.github.io/interview-competency/  
+For career development and interview preparation. Coaching scores are not validated hiring assessments.

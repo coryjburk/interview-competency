@@ -1,4 +1,4 @@
-# V2.1 review and validation checklist
+# V2.1.1 review and validation checklist
 
 ## Prior V2.0 baseline checks (not all rerun in V2.1)
 
@@ -31,11 +31,15 @@ Chromium tests using inlined release HTML, CSS and JavaScript and a simulated lo
 
 Not rerun in V2.1: exhaustive baseline regression tests, actual microphone capture, actual browser persistence, real clipboard/download behavior, external AI service behavior, formal accessibility testing and real user outcome validation. The new quick/focused recording implementation requires live microphone testing; full mock and quick/focused progress are intentionally separate.
 
+## V2.1.1 release checks
+
+152 targeted static and Chromium assertions passed for V2.1.1: local relative links, canonical URLs, attribution, all seven page initializations, visible footers, 320px overflow checks, practice and playbook prompt attribution, scorecard text/CSV attribution and formula protection, print footer visibility, mock coach summary, JSON backup schema and release metadata, and practice draft preservation. All five JavaScript files passed Node syntax checks. No runtime errors were observed during these checks. Browser file navigation was blocked; tests used inlined release resources, simulated localStorage and clipboard, and captured Blob contents. Actual hosted deployment, live recording, real downloads, clipboard permissions, full regression and formal accessibility tests remain pending. Prior V2.0 and V2.1 checks are historical, not new regression results.
+
 ## Hosted peer review gates (not yet verified)
 
 - [ ] Confirm rights to reuse supplied definitions and question bank; confirm approved review audience and distribution location.
 - [ ] Back up original repo and export any existing practice records; preserve legally required notices.
-- [ ] Deploy all files together to a staging location; verify all navigation and help links.
+- [ ] Deploy all 19 files to the new `interview-competency` repository or a staging location; verify all navigation and help links.
 - [ ] Check microphone permission allow/deny, natural pauses, long answers, stop, playback, recognition failure and navigation while requesting permission.
 - [ ] Verify typed fallback in browsers without speech recognition. Test Chrome, Edge, Safari and Firefox on desktop/mobile as applicable.
 - [ ] Verify local storage across reloads, browser restarts, private browsing and quota failures; verify actual file download and re-import.
@@ -49,3 +53,10 @@ Not rerun in V2.1: exhaustive baseline regression tests, actual microphone captu
 ## Scope boundaries
 
 This is a competency interview practice and review toolkit. It is not a validated hiring assessment, does not implement an independent CARL story bank, and does not modify the existing TMAY tool or live repository. The new scoring rubric and storage keys deliberately do not migrate old scores. Legacy branded downloads are not included or linked; if they remain in the existing public repository, they remain accessible until separately archived or removed with authorization.
+
+---
+
+**Career Studio | Competency Interview Toolkit V2.1.1**  
+Created by Cory Burk · © 2026 Cory Burk  
+https://coryjburk.github.io/interview-competency/  
+For career development and interview preparation. Coaching scores are not validated hiring assessments.
