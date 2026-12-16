@@ -1,6 +1,6 @@
 # Career Studio | Competency Interview Toolkit
 
-**User manual · V2.1.1 peer review candidate · Created by Cory Burk**
+**User manual · V2.1.2 peer review candidate · Created by Cory Burk**
 
 **Expected hosted address:** https://coryjburk.github.io/interview-competency/
 
@@ -27,7 +27,7 @@ Tell, then Show: answer directly, then illustrate with your story. For a hypothe
 2. Optional **Interview mode** hides guidance and metrics until review. Type or record one answer. Review the transcript; editing clears the current rating and measured timing. Audio playback is temporary.
 3. Select **Review answer**. Mark each of the four prompts Yes or Needs work. Behavioral questions use CARL; hypothetical questions use assumptions, reasoning, expected outcomes and adaptation.
 4. Select a four-point evidence rating and feedback source (default Self review). Read the suggested improvement; optionally write your own reflection. **Save review** records the attempt without AI.
-5. Optional: expand AI coaching, generate a prompt, copy it to an external assistant and paste its response back. Enter the specific provider/model in Feedback source. The parser recognizes a single `SCORE: X/4` line. Review the rating, complete the checklist and save. Do not share sensitive details.
+5. Optional: expand AI coaching, generate a prompt, copy it to an external assistant and paste its response back. Enter the specific provider/model in the separate AI provider / model field. The parser recognizes a single `SCORE: X/4` line. Review the returned rating and feedback cards, complete the checklist and save. If no unique score is recognized, request a corrected response or choose Self/Peer review for a manual rating. Do not share sensitive details.
 6. Use Previous, Skip / next, or Next question. Save & exit keeps the draft; Resume saved session restores it. Starting another session replaces the draft, not saved reviews. A session summary suggests an unreviewed question or an identified improvement for the next attempt.
 7. My competency development filters saved reviews by track and feedback source. Change is calculated only for repeat attempts on the same question. Use the recommended question to practice again. Export/import quick practice backups separately from full mock backups; clearing one store does not clear the other.
 
@@ -36,12 +36,12 @@ Tell, then Show: answer directly, then illustrate with your story. For a hypothe
 1. Select your target track. Choose any of the four stages: Initial screen, Hiring manager, Team/panel, Final. These are examples, not universal interview requirements. Use Previous question and Next question to move through one question at a time. Interview mode hides hints and ratings until Review answer; answers persist when changing stages.
 2. Type or paste an answer, or select **Record answer** and grant microphone access. A new recording replaces the current answer only after confirmation. Review the transcript. Temporary audio playback is available when supported; it is not saved in history. Use typing if speech recognition fails.
 3. Use **Different question** to cycle variants. Each question keeps its own answer and score. Editing an answer clears its old score.
-4. Read the four evidence anchors. Select a score yourself or with a peer. Motivation is unscored. Set **Feedback source / model** to describe who scored the answers, e.g. Self review or a specific AI model. Use the same source for a comparable run.
+4. Read the four evidence anchors. Select a score yourself or with a peer. Motivation is unscored. Set **Manual assessment source** to Self review or Peer review. AI scores are assigned only through returned feedback. Use the same source for a comparable run.
 5. Review the stage average. A partial average is not a completed stage. Word count and potential filler matches are text-based; duration and pace appear only for measured, unedited transcripts. A filler match may be an intentional word.
 
 ## 4. Optional AI coaching
 
-Select **Generate AI coaching prompt**. Copy it, open an external assistant and paste it there. Return with the full feedback. Set the feedback source/model, paste the response and select **Apply recognized scores and save feedback**. The parser recognizes `Qn: X/4` lines for answered competency questions. Verify the scores; enter missing ones manually. If you change an answer or question, generate a new prompt before applying feedback. AI is not required for any practice or manual rating.
+Select **Generate AI coaching prompt**. Copy it, open an external assistant and paste it there. Return with the full feedback. Enter the AI provider/model, paste the response and select **Apply recognized scores and save feedback**. The parser recognizes `Qn: X/4` lines for answered competency questions. Verify the scores; request a corrected response for missing scores or assign a separately labeled manual review. If you change an answer or question, generate a new prompt before applying feedback. AI is not required for any practice or manual rating.
 
 ## 5. Save and review progress
 
@@ -69,13 +69,13 @@ A percentage is simply the average of scores as a fraction of four. It is not a 
 
 ## 8. Privacy and troubleshooting
 
-Browser storage can be unavailable or cleared. Export regularly. The application does not store audio recordings or operate an AI backend. Browser speech recognition may process audio remotely; external AI receives the text you paste. Use anonymized examples and protect exported files. For microphone use, try a supported browser on HTTPS, check permissions, and use typed practice if needed. If clipboard copying fails, manually select the displayed prompt or summary. If scores do not parse, enter them manually. See the [FAQ](faq.html) for more details.
+Browser storage can be unavailable or cleared. Export regularly. A persistent warning means current changes are only in this tab and may be lost on reload. Use the homepage Resume practice link to reopen a saved quick/focused draft. Older arbitrary feedback-source labels appear as Legacy (unverified). The application does not store audio recordings or operate an AI backend. Browser speech recognition may process audio remotely; external AI receives the text you paste. Use anonymized examples and protect exported files. For microphone use, try a supported browser on HTTPS, check permissions, and use typed practice if needed. If clipboard copying fails, manually select the displayed prompt or summary. If scores do not parse, request a corrected AI response or enter a separately labeled manual review. See the [FAQ](faq.html) for more details.
 
 Exports include product and release attribution. External AI-generated summaries may not follow the requested attribution. Browser storage can be shared by project pages on the same hostname if they use the same keys.
 
 ---
 
-**Career Studio | Competency Interview Toolkit V2.1.1**  
+**Career Studio | Competency Interview Toolkit V2.1.2**  
 Created by Cory Burk · © 2026 Cory Burk  
 https://coryjburk.github.io/interview-competency/  
 For career development and interview preparation. Coaching scores are not validated hiring assessments.

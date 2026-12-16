@@ -1,12 +1,15 @@
 # Career Studio | Competency Interview Toolkit
 
-**V2.1.1 peer review candidate · Created by Cory Burk · Modern Career Coach**
+**V2.1.2 peer review candidate · Created by Cory Burk · Modern Career Coach**
 
 Prepare evidence, not scripts. A free, account-free, browser-based toolkit for learning about competency interviews, practicing an illustrative four-stage interview, and reviewing answers with a peer or coach. External AI is optional. No application backend, API key, analytics integration, build step or third-party JavaScript dependency is required.
 
 **Release status:** Review candidate, not approved for broad public distribution. This package adapts the supplied previous toolkit; it has not been deployed. Confirm rights to reuse the supplied competency definitions, question bank and other materials before redistribution. Creator attribution is not a legal determination of ownership or a license grant.
 
 ## Quick start
+
+- **Resume practice** on the homepage opens the current quick/focused draft, if available. If none exists, the practice setup opens.
+- If a persistent storage warning appears, export before leaving. A failed save retains changes only in the current tab; it does not guarantee browser persistence.
 
 - Open `index.html` from the complete extracted folder. The hosted HTTPS version is preferred for microphone and clipboard features.
 - Choose **Quick practice** (one question), **Focused practice** (3–5 questions), **Prep playbook**, **Full mock interview**, or **Scorecard**. See [User manual](USER_MANUAL.md) and [FAQ](faq.html).
@@ -51,22 +54,22 @@ The average is `sum(scored values) / (4 × count of scored values) × 100`, roun
 **Expected Pages URL:** [https://coryjburk.github.io/interview-competency/](https://coryjburk.github.io/interview-competency/)
 
 1. Keep the original `competency-interview` repository unchanged. Back up the new repository if it already contains files. Confirm reuse and redistribution permissions before sharing or deploying.
-2. Extract the V2.1.1 ZIP. Upload all 19 files at the root of the new repository, replacing the earlier standalone FAQ `index.html` and README. Do not upload the ZIP itself or the enclosing directory. Include `.gitignore` and `.nojekyll` (hidden files may require showing hidden files or using Git).
+2. Extract the V2.1.2 ZIP. Upload all 19 files at the root of the new repository, replacing the earlier standalone FAQ `index.html` and README. Do not upload the ZIP itself or the enclosing directory. Include `.gitignore` and `.nojekyll` (hidden files may require showing hidden files or using Git). If GitHub shows `download` and `download (1)` from the prior upload, rename them to `.gitignore` and `.nojekyll` respectively, or remove the redundant files after confirming the correctly named versions exist. Never manually upload a private pack.
 3. `index.html` is the toolkit homepage; `faq.html` is the FAQ. Do not rename either. Do not copy the old institution-branded documents or private question packs. `.gitignore` is not a security boundary and does not protect web uploads or already tracked files.
 4. In Settings > Pages, choose Deploy from a branch, `main`, `/ (root)`, and save. If using a staging branch, test before promoting. Run the hosted QA checklist; roll back the new repo to its saved version if needed.
 5. A public Pages URL is not access-controlled. For nonpublic peer testing, distribute the ZIP through an approved restricted channel rather than relying on an unlisted link.
 
 ## Data and compatibility
 
-V2.1.1 is a packaging, URL and attribution update. It preserves the V2.1 scoring logic, storage keys and backup schema versions. GitHub Pages project paths under the same hostname share an origin, so localStorage is not isolated by repository path. Export existing data first; other builds using the same keys can share data. The pre-V2 original uses different keys.
+V2.1.2 is a reliability and usability update to V2.1.1. It preserves the rubric, storage keys and backup schema versions, adds persistent storage-failure warnings, separates manual and AI ratings, and adds homepage Resume practice and returned-feedback cards. Prior arbitrary provider labels are retained as Legacy (unverified), not mixed with newly labeled AI results. GitHub Pages project paths under the same hostname share an origin, so localStorage is not isolated by repository path. Export existing data first; other builds using the same keys can share data. The pre-V2 original uses different keys.
 
 V2.0 storage keys retained: `career-studio-competency-mock-v2` and `career-studio-competency-scorecard-v2`. Pre-V2 storage is not read or deleted. V2.1 adds `career-studio-competency-quick-v2.1` for quick/focused drafts and reviews. Existing V2.0 mock and scorecard records retain their original keys and rubric. Legacy backups are **not automatically migrated** because question identities and scoring rules changed. Keep them separately; do not compare legacy scores with V2.0 scores.
 
-Mock state stores track, stage, source, selected variants, answer records, stage feedback and saved runs. Stable question keys are `role|stage|competency|variant` (motivation uses a separate key). Switching variants preserves the original answer under its own key; editing text invalidates its score. AI prompt snapshots are checked before applying returned scores. AI score parsing recognizes lines `Qn: X/4`; review recognized scores and log missing ones manually. The application cannot verify the provenance or quality of external AI responses.
+Mock state stores track, stage, source, selected variants, answer records, stage feedback and saved runs. Stable question keys are `role|stage|competency|variant` (motivation uses a separate key). Switching variants preserves the original answer under its own key; editing text invalidates its score. AI prompt snapshots are checked before applying returned scores. AI score parsing recognizes lines `Qn: X/4`; review recognized scores; request a corrected AI response for missing scores or use a separately labeled self/peer review. The application cannot verify the provenance or quality of external AI responses.
 
 Mock export format: `{ "tool": "career-studio-competency", "version": 2, "state": {...} }`. Import validates recognized IDs, score ranges, dates, source, rubric and complete run structure; skips invalid entries, rejects files over 10 MB, and requires confirmation before replacing current data. Export contains transcripts and feedback, not audio. Runs are deduplicated on unchanged content. Charts filter by track, stage and source; question difficulty can still vary. The V2.1 mock displays one question at a time, with optional hidden hints and a recommendation from the latest filtered run. The current question cursor resets when the stage or page changes; answers persist.
 
-Quick/focused practice stores one resumable session plus saved question reviews. Backups use `{ "tool": "career-studio-competency-practice", "version": 1, "state": {...} }`; import replaces this store only. Saved reviews require an answer, all four self-review prompts, a rating and a feedback source. A changed answer clears its current rating and feedback but does not alter previously saved reviews. The dashboard groups by track and competency, filters by source and reports change only for repeat attempts on the same question and rubric. Quick/focused and full mock histories remain separate to avoid misleading cross-mode comparisons. Focused sets of four or five may include related role questions when the selected competency has only three.
+Quick/focused practice stores one resumable session plus saved question reviews. Backups use `{ "tool": "career-studio-competency-practice", "version": 1, "state": {...} }`; import replaces this store only. Saved reviews require an answer, all four self-review prompts, a rating and a feedback source. Manual ratings are Self review or Peer review. An AI rating requires a returned response with a unique recognized score and a provider/model label. Switching to a manual rating clears the current AI rating. Returned labeled feedback excerpts are displayed alongside the full response. A changed answer clears its current rating and feedback but does not alter previously saved reviews. The dashboard groups by track and competency, filters by source and reports change only for repeat attempts on the same question and rubric. Quick/focused and full mock histories remain separate to avoid misleading cross-mode comparisons. Focused sets of four or five may include related role questions when the selected competency has only three.
 
 Scorecard practice evidence autosaves locally when storage works. Private pack sessions keep evidence and questions in memory only; export before leaving. Changing question source or candidate clears existing evidence after confirmation. CSV cells that could be interpreted as spreadsheet formulas are prefixed with an apostrophe. Private question text is excluded from text/CSV and print views. Review notes may still contain sensitive material.
 
@@ -97,13 +100,13 @@ All seven HTML pages have the same product footer, creator attribution, copyrigh
 
 ## QA and next steps
 
-See [QA checklist](QA_CHECKLIST.md). V2.1.1 passed 152 targeted static and inlined Chromium assertions for links, page initialization, mobile overflow, footers and export attribution; all five JavaScript files passed syntax checks. These checks are not a full regression or hosted test. Prior V2.1 automated Chromium tests used inlined copies of the exact release files and simulated storage because browser navigation was blocked by the review environment. Actual hosted persistence, live microphone capture, clipboard permissions, real external AI outputs, cross-browser behavior and formal accessibility compliance remain unverified. The prior toolkit is not a validated assessment, and the revised rubric requires human calibration.
+See [QA checklist](QA_CHECKLIST.md). V2.1.2 targeted inlined Chromium checks cover storage failure, source integrity, returned feedback, resume and page initialization. Hosted microphone and storage behavior remain pending. V2.1.1 passed 152 targeted static and inlined Chromium assertions for links, page initialization, mobile overflow, footers and export attribution; all five JavaScript files passed syntax checks. These checks are not a full regression or hosted test. Prior V2.1 automated Chromium tests used inlined copies of the exact release files and simulated storage because browser navigation was blocked by the review environment. Actual hosted persistence, live microphone capture, clipboard permissions, real external AI outputs, cross-browser behavior and formal accessibility compliance remain unverified. The prior toolkit is not a validated assessment, and the revised rubric requires human calibration.
 
 Next: review this package, verify rights, test on the hosted site with a small authorized peer group, then fix defects. Keep the separate CARL Interview Coach on hold until this toolkit is stable.
 
 ---
 
-**Career Studio | Competency Interview Toolkit V2.1.1**  
+**Career Studio | Competency Interview Toolkit V2.1.2**  
 Created by Cory Burk · © 2026 Cory Burk  
 https://coryjburk.github.io/interview-competency/  
 For career development and interview preparation. Coaching scores are not validated hiring assessments.

@@ -1,4 +1,4 @@
-# V2.1.1 review and validation checklist
+# V2.1.2 review and validation checklist
 
 ## Prior V2.0 baseline checks (not all rerun in V2.1)
 
@@ -56,7 +56,19 @@ This is a competency interview practice and review toolkit. It is not a validate
 
 ---
 
-**Career Studio | Competency Interview Toolkit V2.1.1**  
+**Career Studio | Competency Interview Toolkit V2.1.2**  
 Created by Cory Burk · © 2026 Cory Burk  
 https://coryjburk.github.io/interview-competency/  
 For career development and interview preparation. Coaching scores are not validated hiring assessments.
+
+## V2.1.2 reliability release
+
+- Confirm the correct `.gitignore` and `.nojekyll` filenames; prior browser uploads may have renamed them to `download` and `download (1)`.
+- Force storage writes to fail: a persistent warning must remain visible; quick review and mock run messages must not claim persistence. Export in-memory data before leaving.
+- Verify manual self/peer scores cannot be labeled AI merely by typing a provider name. Apply a returned response with a recognized score; switch to manual review and confirm the AI label is removed.
+- Verify returned feedback cards escape markup and retain the original response. Test missing/duplicate scores and stale prompts.
+- Verify Resume practice with and without a stored session.
+- Check legacy arbitrary provider labels are separated as unverified.
+- Hosted storage, microphone, real AI, cross-browser and accessibility testing remain required.
+
+**Completed V2.1.2 checks:** 59 targeted Chromium assertions passed using inlined resources, simulated localStorage and injected query parameters for resume. Tested seven page initializations, horizontal overflow at 320/390/1440px, save failure/recovery, resume, self/peer/AI labels, duplicate score rejection, escaped feedback, and mock/scorecard warnings. No observed JavaScript runtime errors. All five JavaScript files passed syntax checks. Relative HTML resources and seven versioned footers were verified. Localhost navigation was blocked; no hosted or live microphone test was performed.
